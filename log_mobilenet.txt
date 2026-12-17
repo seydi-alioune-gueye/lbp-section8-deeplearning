@@ -1,0 +1,9 @@
+training (1000, 128, 128, 3), test (1000, 128, 128, 3), Keras 3.16.0 (torch)
+graine 0: A base gelee 96.7 % (precision 97.8, rappel 95.6) | B fine-tuning 97.1 % (precision 95.7, rappel 98.6, confusion 478/22/7/493)  (383 s)
+graine 1: A base gelee 96.4 % (precision 97.7, rappel 95.0) | B fine-tuning 97.5 % (precision 96.7, rappel 98.4, confusion 483/17/8/492)  (431 s)
+graine 2: A base gelee 97.4 % (precision 96.8, rappel 98.0) | B fine-tuning 98.0 % (precision 97.6, rappel 98.4, confusion 488/12/8/492)  (351 s)
+graine 3: A base gelee 95.9 % (precision 95.1, rappel 96.8) | B fine-tuning 97.5 % (precision 97.6, rappel 97.4, confusion 488/12/13/487)  (295 s)
+graine 4: A base gelee 95.8 % (precision 96.5, rappel 95.0) | B fine-tuning 97.4 % (precision 96.8, rappel 98.0, confusion 484/16/10/490)  (304 s)
+A base gelee : moyenne 96.4 % (ecart-type 0.6), min 95.8, max 97.4
+B fine-tuning : moyenne 97.5 % (ecart-type 0.3), min 97.1, max 98.0
+Ecrit : resultats_cnn_mobilenet.csv, resultats_cnn_mobilenet.png
